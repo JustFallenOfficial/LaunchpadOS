@@ -1,0 +1,6 @@
+{
+  "name": "Launchpad OS MK1 Ultimate",
+  "description": "A standalone desktop/web application that transforms the Launchpad Mini MK1 into a multifunctional audio workstation, visual controller, performance instrument, and productivity tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
